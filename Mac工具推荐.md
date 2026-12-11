@@ -30,6 +30,7 @@
 | 视频播放         | <img src="./Mac工具推荐.assets/IINA.png" alt="IINA" width="30em" />[**IINA**](https://www.iina.io/?source=https://macwk.com/soft/iina)    <img src="./Mac工具推荐.assets/Infuse Pro.png" alt="Infuse Pro" width="30em" />[Infuse Pro](https://apps.apple.com/cn/app/id1136220934#?platform=mac)    <img src="./Mac工具推荐.assets/VLC.png" alt="VLC" width="30em" />[VLC](http://www.videolan.org/vlc/) |
 | 密码管理         | <img src="./Mac工具推荐.assets/Bitwarden.png" alt="Bitwarden" width="30em" />[Bitwarden](https://bitwarden.com/) |
 | 壁纸             | <img src="./Mac工具推荐.assets/pap.er.png" alt="pap.er" width="30em" />[pap.er](http://paper.meiyuan.in/) |
+| 文件管理         | <img src="./Mac工具推荐.assets/DirDeck.png" alt="DirDeck" width="30em" />[DirDeck](https://dirdeck.com/) |
 | 文件临时存放     | <img src="./Mac工具推荐.assets/Yoink.png" alt="Yoink" width="30em" />[Yoink](https://apps.apple.com/cn/app/yoink/id457622435?mt=12) |
 | 右键菜单         | <img src="./Mac工具推荐.assets/超级右键.png" alt="超级右键" width="30em" />[超级右键](https://apps.apple.com/cn/app/%E8%B6%83.5%E7%BA%A7%E3.5%8F%B3%E9%94%AE-irightmouse/id1497428978?mt=12) |
 | 系统监控         | <img src="./Mac工具推荐.assets/iStat Menus.png" alt="iStat Menus" width="30em" />[iStat Menus](https://bjango.com/mac/istatmenus/)  <img src="./Mac工具推荐.assets/Stats.png" alt="Stats" width="30em" />[Stats](https://github.com/exelban/stats/releases)  <img src="./Mac工具推荐.assets/ITraffic.png" alt="ITraffic" width="30em" />[ITraffic](https://github.com/foamzou/ITraffic-monitor-for-mac) |
